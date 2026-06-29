@@ -22,6 +22,11 @@ class EximFailsTable
                     ->sortable()
                     ->copyable()
                     ->icon('heroicon-o-envelope'),
+
+                TextColumn::make('domain.domain')
+                    ->label('Domain')
+                    ->searchable()
+                    ->sortable(),                       
                 
                 IconColumn::make('enabled')
                     ->label('Enabled')
